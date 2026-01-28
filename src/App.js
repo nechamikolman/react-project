@@ -1,0 +1,25 @@
+import React from "react";
+import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
+
+import AppBar from "./components/AppBar"
+import Home from "./components/Home";
+import RecipeList from "./components/RecipeList";
+import RecipeDetails from "./components/RecipeDetails";
+import Login from "./components/Login";
+
+function App() {
+  return (
+    <Router>
+      <AppBar/>
+      <Routes>
+        <Route path="/" element={<Home/>} />
+        <Route path="/RecipeList" element={<RecipeList />} />
+        <Route path="/RecipeList/:id" element={<RecipeDetails />} />
+        <Route path="/Login" element={<Login />} />
+      </Routes>
+    </Router>
+  );
+}
+
+export default App;
+
