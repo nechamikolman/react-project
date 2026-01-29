@@ -18,6 +18,7 @@ const RecipeList = () => {
         </div>
         </button>
       ))}
+      <button onClick={() => navigate("/AddRecipe")} >להוספת מתכון</button>
     </div>
   );
 };

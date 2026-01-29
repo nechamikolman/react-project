@@ -6,6 +6,7 @@ import Home from "./components/Home";
 import RecipeList from "./components/RecipeList";
 import RecipeDetails from "./components/RecipeDetails";
 import Login from "./components/Login";
+import AddRecipe from "./components/AddRecipe";
 
 function App() {
   return (
@@ -16,6 +17,7 @@ function App() {
         <Route path="/RecipeList" element={<RecipeList />} />
         <Route path="/RecipeList/:id" element={<RecipeDetails />} />
         <Route path="/Login" element={<Login />} />
+        <Route path="/AddRecipe" element={<AddRecipe />} />
       </Routes>
     </Router>
   );
